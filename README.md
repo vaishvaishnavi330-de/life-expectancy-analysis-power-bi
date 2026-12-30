@@ -71,3 +71,15 @@ Developed a two-page interactive Power BI dashboard to analyze global life expec
 - Interactive Dashboard Development
 - Data Analysis and Interpretation
 - Comparative Analysis
+  
+## Dataset Source
+
+- Dataset obtained through the CloudyML Data Analytics course.
+- Format: Microsoft Excel.
+- Used for independent data analysis and Power BI dashboard development.
+
+## Project Contribution
+
+This project was independently completed as part of my Data Analytics learning journey.
+
+I used the Excel dataset provided through the course to explore life expectancy indicators, analyse data and develop an interactive Power BI dashboard. The dashboard and visualisations were created independently by me.
