@@ -21,3 +21,6 @@ To explore life expectancy data and present insights through data visualisation 
 ## Dashboard Preview
 
 ![Life Expectancy Dashboard](life-expectancy-dashboard.png)
+## Dashboard – Page 2
+
+![Life Expectancy Dashboard Page 2](life-expectancy-dashboard-page2.png)
