@@ -17,3 +17,7 @@ To explore life expectancy data and present insights through data visualisation 
 - Data visualisation
 - Power BI dashboard development
 - Analytical thinking
+
+## Dashboard Preview
+
+![Life Expectancy Dashboard](life-expectancy-dashboard.png)
